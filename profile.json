@@ -1,7 +1,7 @@
 {
   "name": "Hemesh Gupta",
-  "title": "Software Engineer II at Salesforce",
-  "description": "Software Engineer II at Salesforce, Bengaluru, building backend systems for Tableau Licensing Services. CS graduate of BITS Pilani.",
+  "title": "Security-focused backend engineer; Software Engineer II at Salesforce",
+  "description": "Security-focused backend engineer. Software Engineer II at Salesforce, Bengaluru, building identity, licensing token, and secrets-backed services for Tableau on Salesforce Hyperforce. CS graduate of BITS Pilani.",
   "url": "https://hemeshgupta.com/",
   "location": "Bengaluru, India",
   "email": "hgpt185@gmail.com",
@@ -20,7 +20,13 @@
     "MongoDB",
     "DynamoDB",
     "REST APIs",
-    "Distributed systems"
+    "Distributed systems",
+    "KMS",
+    "Vault",
+    "Token provisioning",
+    "Config drift detection",
+    "Packet capture",
+    "Rate limiting"
   ],
   "experience": [
     {
@@ -86,13 +92,21 @@
   ],
   "projects": [
     {
-      "title": "Real-Time Collaborative Editor",
-      "url": "https://github.com/hgpt185/google-docs-clone",
+      "title": "Packet Sniffer",
+      "url": "https://github.com/hgpt185/Packet-Sniffer",
       "tags": [
-        "TypeScript",
-        "Socket.io",
-        "MongoDB",
-        "React"
+        "Java",
+        "Networking",
+        "Systems"
+      ]
+    },
+    {
+      "title": "Rate Limiter",
+      "url": "https://github.com/hgpt185/rate-limiter-design",
+      "tags": [
+        "Java",
+        "Low-level design",
+        "Abuse prevention"
       ]
     },
     {
@@ -103,6 +117,16 @@
         "Compilers",
         "Systems",
         "Parsers"
+      ]
+    },
+    {
+      "title": "Real-Time Collaborative Editor",
+      "url": "https://github.com/hgpt185/google-docs-clone",
+      "tags": [
+        "TypeScript",
+        "Socket.io",
+        "MongoDB",
+        "React"
       ]
     },
     {
@@ -133,25 +157,6 @@
         "REST API",
         "Maven"
       ]
-    },
-    {
-      "title": "Packet Sniffer",
-      "url": "https://github.com/hgpt185/Packet-Sniffer",
-      "tags": [
-        "Java",
-        "Networking",
-        "Systems"
-      ]
-    },
-    {
-      "title": "Personal Website",
-      "url": "https://github.com/hgpt185/personal-website",
-      "tags": [
-        "React",
-        "TypeScript",
-        "Tailwind CSS",
-        "Framer Motion"
-      ]
     }
   ],
   "sameAs": [
@@ -159,5 +164,16 @@
     "https://www.linkedin.com/in/hemeshgupta/",
     "https://x.com/hemeshgpt"
   ],
-  "resumeHtml": "https://hemeshgupta.com/resume.html"
+  "resumeHtml": "https://hemeshgupta.com/resume.html",
+  "focus": [
+    "Application security",
+    "Identity and access management",
+    "Secrets management (KMS, Vault)",
+    "Token provisioning",
+    "Configuration drift detection",
+    "Network traffic analysis",
+    "Rate limiting and abuse prevention",
+    "Distributed systems"
+  ],
+  "securityContact": "https://hemeshgupta.com/.well-known/security.txt"
 }

@@ -1,11 +1,12 @@
 # Hemesh Gupta
 
-> Software Engineer II at Salesforce, Bengaluru, building backend systems for Tableau Licensing Services — licensing infrastructure, user services, and cloud migrations. BE Computer Science graduate of BITS Pilani (2020–2024, 8.5/10). Interested in distributed systems, AI infrastructure, developer tools, and building software products.
+> Security-focused backend engineer. Software Engineer II at Salesforce, Bengaluru, building backend systems for Tableau Licensing Services — identity and user lifecycle APIs, license token provisioning, KMS/Vault-backed services, and cloud migrations. BE Computer Science graduate of BITS Pilani (2020–2024, 8.5/10). Interested in application security, identity, secrets management, and distributed systems.
 
 ## Sections
 
 - [Website (canonical)](https://hemeshgupta.com/)
 - [About](https://hemeshgupta.com/#about)
+- [Security work](https://hemeshgupta.com/#posture)
 - [Experience](https://hemeshgupta.com/#experience)
 - [Education](https://hemeshgupta.com/#education)
 - [Projects](https://hemeshgupta.com/#projects)
@@ -13,7 +14,11 @@
 
 ## Resume
 
-- [Accessible HTML resume](https://hgpt185.github.io/portfolio-site-v2/resume.html) — employment history, education and skills
+- [Accessible HTML resume](https://hemeshgupta.com/resume.html) — employment history, education and skills
+
+## Security contact
+
+- [security.txt](https://hemeshgupta.com/.well-known/security.txt) — vulnerability disclosure contact
 
 ## Full content
 
