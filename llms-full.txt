@@ -1,4 +1,4 @@
-# Hemesh Gupta — Security-focused Backend Engineer
+# Hemesh Gupta — Software Engineer
 
 Canonical website: https://hemeshgupta.com/
 
@@ -7,26 +7,15 @@ Recruiter-friendly HTML resume: https://hemeshgupta.com/resume.html
 ## Identity
 
 - **Name:** Hemesh Gupta
-- **Role:** Software Engineer II at Salesforce, Bengaluru (security-focused backend engineer)
-- **Focus:** Application security, identity and access, token provisioning, secrets management (KMS, Vault), config integrity, network analysis, distributed systems
+- **Role:** Software Engineer II at Salesforce, Bengaluru
+- **Focus:** Backend engineering, distributed systems, AI infrastructure, developer tools, software products
 - **Location:** Bengaluru, India
 - **Email:** hgpt185@gmail.com
 - **Education:** BE Computer Science, BITS Pilani (Nov 2020 – Jul 2024), grade 8.5/10
 
 ## About
 
-Software Engineer II at Salesforce, Bengaluru, building backend systems for Tableau Licensing Services. Work spans licensing infrastructure, user services, and cloud migrations, with a focus on reliability and scale. Builds the services that decide who gets in: identity and user lifecycle APIs, license token provisioning, and the keys and secrets underneath them, and makes sure they keep working when someone tries to break them.
-
-## Where the work meets security
-
-- **Identity & access:** User lifecycle APIs for Tableau Cloud Manager's User Service, with saga-based sync to Tableau Pods (Salesforce).
-- **Entitlement tokens:** Cloud-native license token provisioning service on Salesforce Hyperforce, sub-100 ms p99; license activation and lease management (Salesforce).
-- **Keys & secrets:** KMS and Vault in the daily stack for Hyperforce licensing services (Salesforce).
-- **Data migration:** Zero-downtime migration of enterprise licensing data from legacy AWS infrastructure to Hyperforce (Salesforce).
-- **Config integrity:** Drift detection pipeline for Tableau Cloud pods against a golden baseline (Salesforce internship).
-- **Network visibility:** Java packet sniffer with live capture, port scanning, and traffic analysis (side project).
-- **Abuse prevention:** Low-level rate limiter implementation (side project).
-- **Memory-level code:** ERPLAG compiler in C from scratch (BITS Pilani).
+Software Engineer II at Salesforce, Bengaluru, building backend systems for Tableau Licensing Services. Work spans licensing infrastructure, user services, and cloud migrations, with a focus on reliability and scale. Drawn to hard problems: distributed systems, AI infrastructure, and the kind of engineering which leaves an impact. Builds side projects and writes about things encountered along the way.
 
 ## Experience
 
@@ -63,7 +52,6 @@ Automated a full regression suite using Selenium and Pytest, replacing hours of 
 - **Backend:** Spring Boot, Ktor, REST APIs, DynamoDB (multi-region), AWS Step Functions, saga patterns
 - **Frontend:** React, Tailwind CSS
 - **Realtime/data:** Socket.io, operational transforms, MongoDB
-- **Security:** KMS, Vault, token provisioning, config drift detection, packet capture, port scanning, rate limiting
 - **Tools & platforms:** Git, GitLab, S3, Dagger, Slack, Selenium, Pytest, Django, Salesforce Hyperforce, KMS, Vault, Bazel
 
 ## Projects
@@ -73,7 +61,6 @@ Automated a full regression suite using Selenium and Pytest, replacing hours of 
 - [chotu: URL Shortener](https://github.com/hgpt185/chotu) — URL shortener service built with Spring Boot. Clean REST API and redirect tracking. Java, Spring Boot.
 - [ASCII Image Converter](https://github.com/hgpt185/AsciiImage) — Converts any image into ASCII art. CLI tool and Django REST API, deployed with WSGI. Python, Django.
 - [Spring Boot E-Commerce API](https://github.com/hgpt185/spring-boot-ecom-proj) — RESTful product catalog and shopping cart API with CRUD, image uploads, and keyword search. Java, Spring Boot.
-- [Rate Limiter](https://github.com/hgpt185/rate-limiter-design) — Low-level rate limiter implementation for abuse prevention. Java.
 - [Packet Sniffer](https://github.com/hgpt185/Packet-Sniffer) — Java network tool for capturing and inspecting live traffic, with port scanning and basic traffic analysis.
 - [Personal Website](https://github.com/hgpt185/personal-website) — Original portfolio built with React, Tailwind CSS, and Framer Motion.
 
@@ -92,7 +79,6 @@ Automated a full regression suite using Selenium and Pytest, replacing hours of 
 
 ## Machine-readable references
 
-- security.txt: https://hemeshgupta.com/.well-known/security.txt
 - llms.txt: https://hemeshgupta.com/llms.txt
 - profile.json: https://hemeshgupta.com/profile.json
 - Canonical page: https://hemeshgupta.com/

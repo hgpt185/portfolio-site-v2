@@ -5,7 +5,7 @@ function syncThemeButton() {
   const label = `Switch to ${dark ? 'light' : 'dark'} theme`;
   toggle.setAttribute('aria-label', label);
   toggle.title = label;
-  themeColor.setAttribute('content', dark ? '#0e1a2b' : '#f2f5f9');
+  themeColor.setAttribute('content', dark ? '#19181a' : '#ffffff');
 }
 syncThemeButton();
 toggle.addEventListener('click', () => {
@@ -15,3 +15,12 @@ toggle.addEventListener('click', () => {
   syncThemeButton();
 });
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// Keep linked project images usable through the native link context menu.
+for (const eventName of ['dragstart', 'contextmenu']) {
+  document.addEventListener(eventName, (event) => {
+    if (!(event.target instanceof HTMLImageElement)) return;
+    if (eventName === 'contextmenu' && event.target.closest('a')) return;
+    event.preventDefault();
+  });
+}

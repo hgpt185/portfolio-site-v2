@@ -1,8 +1,0 @@
-# Security contact for hemeshgupta.com and the open-source projects at
-# https://github.com/hgpt185. Reports are welcome; please allow 7 days for a
-# first reply and do not publish details until a fix is available.
-Contact: mailto:hgpt185@gmail.com
-Expires: 2027-12-11T00:00:00.000Z
-Preferred-Languages: en
-Canonical: https://hemeshgupta.com/.well-known/security.txt
-Policy: https://hemeshgupta.com/.well-known/security.txt
